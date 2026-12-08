@@ -1,1 +1,8 @@
-<!doctype html><meta charset=utf-8><meta name=robots content=noindex><meta http-equiv=refresh content="0;url=https://html-strengths-chambers-appreciation.trycloudflare.com"><title>cc</title><a href="https://html-strengths-chambers-appreciation.trycloudflare.com">→</a>
+<!doctype html><meta charset=utf-8><meta name=robots content=noindex><title>cc</title>
+<p id=m>つないでいます…</p><script>
+function go(u){u=(u||'').trim();if(/^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(u)){location.replace(u);return true}return false}
+function fail(){document.getElementById('m').textContent='つながりません。1〜2分待って、もう一度開いてください。'}
+fetch('https://api.github.com/repos/tenma2066-tech/cc/contents/url.txt?t='+Date.now(),{headers:{Accept:'application/vnd.github.raw'},cache:'no-store'})
+.then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){if(!go(t))throw 0})
+.catch(function(){fetch('url.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){if(!go(t))fail()}).catch(fail)});
+</script>
